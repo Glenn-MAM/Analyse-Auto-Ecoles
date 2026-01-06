@@ -1,0 +1,4 @@
+pandas
+folium
+requests
+beautifulsoup4
